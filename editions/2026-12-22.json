@@ -4,37 +4,43 @@
   "id": "urn:denni-prehled:2026-12-22",
   "date": "2026-12-22",
   "lang": "cs",
-  "intro": "Velké obchody zavřou na Štědrý den nejpozději v poledne a s koncem roku skončí cenové stropy na paliva.",
+  "intro": "Evropská komise schválila financování nových bloků v Dukovanech a na Ukrajině se chystá sváteční příměří.",
   "sections": [
     {
       "title": "Co hýbe republikou",
       "items": [
         {
+          "title": "Brusel schválil financování Dukovan",
+          "text": "Stát může dát firmě Elektrárna Dukovany II zvýhodněnou půjčku na přípravu a stavbu dvou nových jaderných bloků. Bez souhlasu Evropské komise by to nešlo, posuzování trvalo něco přes rok.\n\nOba reaktory mají stát 407 miliard korun v cenách loňského roku. Příští rok chce firma požádat o stavební povolení. Stavba prvního bloku má podle korejské strany začít v roce 2029, dokončení se plánuje na rok 2036.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ek-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech-380682"}],
+          "date": "22. 12."
+        },
+        {
           "title": "Obchody o svátcích: 24. 12. jen do poledne",
-          "text": "Prodejny nad 200 m² musí na Štědrý den zavřít nejpozději ve 12:00, většina řetězců skončí už v 11:45. Penny bude mít zavřeno celý den.\n\nZavřeno bude také 25. a 26. prosince a na Nový rok. Mezi svátky se otevírá v neděli 27. 12., po Silvestru v sobotu 2. 1. Na Silvestra supermarkety plánují zavřít mezi 17. a 18. hodinou. Malé obchody s potravinami si otevírací dobu určují samy.",
+          "text": "Prodejny nad 200 m² musí na Štědrý den zavřít nejpozději ve 12:00, většina řetězců skončí už v 11:45. Penny bude mít zavřeno celý den.\n\nZavřeno bude také 25. a 26. prosince a na Nový rok. Na Silvestra supermarkety plánují zavřít mezi 17. a 18. hodinou. Malé obchody s potravinami si otevírací dobu určují samy.",
           "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/velke-obchody-budou-o-vanocich-otevrene-po-cast-stedreho-dne-pak-musi-zavrit-380645"}],
           "date": "21. 12."
         },
         {
           "title": "Cenové stropy na paliva koncem roku skončí",
-          "text": "Vláda neprodlouží regulaci cen pohonných hmot, která platí od začátku října. Zároveň skončí úleva na spotřební dani z nafty, její výši článek neuvádí.\n\nStrop pro naftu je teď zhruba o 8,50 Kč na litr níž než na začátku října, u benzinu o 7,50 Kč. Opatření stála rozpočet asi miliardu korun měsíčně.",
+          "text": "Vláda neprodlouží regulaci cen pohonných hmot, která platí od začátku října. Skončí i úleva na spotřební dani z nafty.\n\nStrop pro naftu je teď zhruba o 8,50 Kč na litr níž než na začátku října, u benzinu o 7,50 Kč. Opatření stála rozpočet asi miliardu korun měsíčně.",
           "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/regulace-cen-paliv-od-ledna-skonci-rozhodla-vlada-380642"}],
           "date": "21. 12."
         },
         {
-          "title": "Vláda odvolala šéfa kybernetického úřadu",
-          "text": "Lukáš Kintr končí v čele NÚKIB, úřad povede jeho náměstek Tomáš Krejčí. Odvolání předcházela premiérova kritika úřadu kvůli kybernetickému útoku na ministerstvo vnitra.\n\nVnitřní sítě ministerstva a podřízených složek nebyly podle jeho zástupců dostatečně oddělené. Kintr uvádí, že na to úřad ministerstvo upozornil v podrobné zprávě letos na jaře.",
-          "sources": [
-            {"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor"},
-            {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-odvolala-sefa-nukibu-kintra-pisi-seznam-zpravy-380656"}
-          ],
-          "date": "21. 12."
+          "title": "D35 vede souvisle až k Litomyšli",
+          "text": "Od úterý se jezdí po novém úseku dálnice D35 mezi Džbánovem a Litomyšlí. Měří 7,6 kilometru, navazuje na obchvat Vysokého Mýta a otevřel se víc než měsíc před termínem. Po dálnici se tak dá dojet od Hradce Králové až k Litomyšli.\n\nU mostu přes Končinský potok je zhruba kilometr zatím jen v jednom pruhu. Druhá strana se má otevřít kolem 15. ledna.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/silnicari-otevreli-novy-usek-d35-s-mesicnim-predstihem-380691"}],
+          "date": "22. 12."
         },
         {
           "title": "Televizní a rozhlasové poplatky má nahradit podíl z daně",
-          "text": "Koalice se dohodla, že Česká televize a Český rozhlas mají místo poplatků dostávat pevnou roční částku z výnosu daně z příjmu firem. Zvyšovala by se, když inflace souhrnně překročí 6 %. Konkrétní výši premiér neuvedl.\n\nZatím jde o návrh, poplatky platí dál. Změna má podle premiéra začít nejpozději 1. července, jednání s opozicí je plánované na 4. ledna.",
-          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ct-a-cro-budou-financovane-pevnou-castkou-upravovanou-o-inflaci-tvrdi-babis-380660"}],
-          "date": "21. 12."
+          "text": "Koalice se dohodla, že Česká televize a Český rozhlas mají místo poplatků dostávat pevnou roční částku z daně z příjmu firem. Zatím jde o návrh, poplatky platí dál. Změna má podle premiéra začít nejpozději 1. července.\n\nStarostové a hejtmani v úterý upozornili, že by kraje a obce přišly o část daňových příjmů.",
+          "sources": [
+            {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ct-a-cro-budou-financovane-pevnou-castkou-upravovanou-o-inflaci-tvrdi-babis-380660"},
+            {"name": "ČT24, souhrn dne", "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-utery-22-prosince-380696"}
+          ],
+          "date": "21.–22. 12."
         }
       ]
     },
@@ -42,32 +48,32 @@
       "title": "Co hýbe světem",
       "items": [
         {
+          "title": "Ukrajina se připravuje na sváteční příměří",
+          "text": "Prezident Zelenskyj to oznámil po telefonátu s Donaldem Trumpem. Podle iROZHLASu je příměří dohodnuté s ruskou stranou za amerického zprostředkování a má platit 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna. Vyjádření Moskvy článek neobsahuje.\n\nZelenskyj také počítá s brzkým návratem dalších 700 zajatých Ukrajinců. Termín výměny neuvedl.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-svet/zelenskyj-jednal-s-trumpem-o-svatecnim-primeri-kyjev-pocita-s-navratem-dalsich_2612221709_zfr"}],
+          "date": "22. 12."
+        },
+        {
+          "title": "USA zpřísňují vývoz čipů, tlačí i na spojence",
+          "text": "Kongres schválil zákon, podle kterého bude moci rozhodovat o vývozu pokročilých čipů. Firmy budou muset sledovat, kde jejich čipy končí. Chybí podpis prezidenta.\n\nSpojenci včetně Nizozemska a Japonska mají omezit prodej strojů na výrobu čipů do Číny, jinak jim hrozí jednostranná americká omezení. Týká se to i nizozemské firmy ASML. EU žádá přehodnocení, Čína hrozí protiopatřeními.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/cina-i-eu-kritizuji-zakon-o-zprisneni-vyvozu-cipu-ktery-schvalil-kongres-usa-380685"}],
+          "date": "22. 12."
+        },
+        {
           "title": "OSN má mít od ledna jen dočasnou šéfku",
-          "text": "Rada bezpečnosti se ani na jedenáct pokusů neshodla na nástupci Antónia Guterrese, kterému mandát končí 31. prosince. Doporučila proto Catherine Pollardovou z Guyany, která v OSN řídí personální a rozpočtovou agendu.\n\nOrganizaci by měla vést dva měsíce, do konce února. Podle agentury Reuters se dosud nestalo, že by mandát vypršel bez zvoleného nástupce.",
+          "text": "Rada bezpečnosti se ani na jedenáct pokusů neshodla na nástupci Antónia Guterrese, kterému mandát končí 31. prosince. Doporučila proto Catherine Pollardovou z Guyany, která by organizaci vedla do konce února.\n\nPodle agentury Reuters se dosud nestalo, že by mandát vypršel bez zvoleného nástupce.",
           "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/docasnou-sefkou-osn-ma-byt-guyanska-diplomatka-pollardova-navrhla-rada-bezpecnosti-380673"}],
           "date": "21. 12."
         },
         {
           "title": "Ruská těžba ropy je nejníž od roku 2003",
-          "text": "V listopadu Rusko těžilo 8,48 milionu barelů denně, meziročně asi o 900 tisíc méně. Vyplývá to z dat OPEC a iniciativy JODI, která zpracovala agentura Bloomberg.\n\nHlavní příčinou jsou ukrajinské útoky na rafinerie, které pak odebírají méně suroviny. Letos jich na ruská ropná zařízení bylo nejméně 230, téměř dvakrát víc než loni.",
+          "text": "V listopadu Rusko těžilo 8,48 milionu barelů denně, meziročně asi o 900 tisíc méně. Hlavní příčinou jsou ukrajinské útoky na rafinerie, které pak odebírají méně suroviny.\n\nLetos jich na ruská ropná zařízení bylo nejméně 230, téměř dvakrát víc než loni.",
           "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-svet/tezba-ropy-v-rusku-se-dostala-na-nejnizsi-uroven-od-roku-2003-duvodem-jsou_2612211725_jor"}],
           "date": "21. 12."
         },
         {
-          "title": "Výbuch v Bejrútu má po šesti letech obžalobu",
-          "text": "Soudce Tárik Bítár podal obžalobu kvůli explozi v bejrútském přístavu ze srpna 2020, při které zemřelo přes 200 lidí. Podle AFP je mezi obžalovanými i tehdejší prezident Michel Aún, jeho případem se má zabývat parlament.\n\nZatykač dostalo deset lidí včetně expremiéra Hasana Dijába a bývalého velitele armády. Úmyslný čin soudce vyloučil, výbuch 2 750 tun dusičnanu amonného připisuje souhře pochybení.",
-          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-naridil-zadrzeni-exvelitele-libanonske-armady-za-obri-vybuch-v-bejrutu-380655"}],
-          "date": "21. 12."
-        },
-        {
-          "title": "V Srbsku zadrželi expremiéra Vučeviče",
-          "text": "Prokuratura v Novém Sadu ho s dalšími osmi lidmi podezírá ze zneužití úřední pozice a praní peněz. Jde o městský nákup předražených pozemků pro silnici, která nikdy nevznikla. Firma na něm podle úřadů neoprávněně získala přes 38 milionů dinárů, tedy víc než 8 milionů korun.\n\nVučević byl deset let starostou Nového Sadu a premiérem do dubna 2025, kdy po protestech podal demisi.",
-          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-srbsku-zadrzeli-expremiera-vucevice-380646"}],
-          "date": "21. 12."
-        },
-        {
           "title": "Sonda našla nové útvary na okraji Sluneční soustavy",
-          "text": "Sonda IMAP, kterou NASA vypustila loni v září, zmapovala okraj heliosféry, bubliny obklopující Sluneční soustavu. Známý oblouk částic, takzvaná stužka, je výrazně užší, než se čekalo.\n\nPoprvé zachytila i řídké vlákno, které může být prvním pozorovaným dokladem vírů na vnějším okraji heliosféry. Ten tedy zřejmě není hladký. Původ další struktury v ohonu heliosféry zatím není známý.",
+          "text": "Sonda IMAP, kterou NASA vypustila loni v září, zmapovala okraj heliosféry, bubliny obklopující Sluneční soustavu. Známý oblouk částic, takzvaná stužka, je výrazně užší, než se čekalo.\n\nPoprvé zachytila i řídké vlákno, které může být prvním dokladem vírů na vnějším okraji heliosféry. Ten tedy zřejmě není hladký.",
           "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/veda/sonda-odhalila-na-okraji-slunecni-soustavy-nezname-struktury-380641"}],
           "date": "21. 12."
         }
@@ -78,14 +84,17 @@
       "items": [
         {
           "title": "Anthropic vydal Claude Opus 5.6 a Sonnet 5.6",
-          "text": "Oba modely stojí stejně jako jejich předchůdci. Sonnet 5.6 je nově i v bezplatné verzi Claude. Předplatitelé mají přes svátky dvojnásobné limity.\n\nPodle vlastních testů Anthropicu modely překonávají konkurenci. Simon Willison zlepšení označuje za velké, u videa měl ale Opus proti GPT-6.3 Astra nevýhodu: vše musel vytvořit kódem a svůj zvuk si nemohl poslechnout.",
-          "sources": [{"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"}],
+          "text": "Oba modely stojí stejně jako jejich předchůdci a Sonnet 5.6 je i v bezplatné verzi Claude. Předplatitelé mají přes svátky dvojnásobné limity. V souhrnném indexu Artificial Analysis má Opus 65 bodů a předstihl GPT-6.3 Astra.\n\nDotazy na předtrénování jazykových modelů Anthropic nově přesměrovává na starší Opus 5.5. Simon Willison v tom vidí spíš snahu znemožnit ostatním, aby firmu s pomocí Claude dohnali.",
+          "sources": [
+            {"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"},
+            {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"}
+          ],
           "date": "21. 12."
         },
         {
-          "title": "Názor: bezpečnost, nebo odříznutí konkurence?",
-          "text": "Od příštího modelu Opus chce Anthropic blokovat výzkum předtrénování jazykových modelů. Zdůvodňuje to tím, že modely čím dál lépe nacházejí způsoby, jak trénink zefektivnit. Jeho vlastních výzkumných modelů se omezení netýká.\n\nWillison namítá, že bezpečnostní důvod se těžko odlišuje od snahy znemožnit ostatním, aby firmu s pomocí Claude dohnali.",
-          "sources": [{"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"}],
+          "title": "OpenAI ukázala GPT-Ada, zatím jen pro partnery",
+          "text": "Model je dostupný jen vybraným firmám a výzkumným organizacím v novém programu Voyager. První testy podle OpenAI ukázaly velký potenciál třeba v návrhu čipů, vývoji softwaru a robotice. Kdy a jestli se dostane k běžným uživatelům, neříká.",
+          "sources": [{"name": "OpenAI", "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"}],
           "date": "21. 12."
         }
       ]
