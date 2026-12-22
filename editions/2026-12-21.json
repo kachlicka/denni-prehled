@@ -1,0 +1,124 @@
+{
+  "title": "Denní přehled",
+  "subtitle": "pondělí 21. prosince 2026",
+  "id": "urn:denni-prehled:2026-12-21",
+  "date": "2026-12-21",
+  "lang": "cs",
+  "intro": "Zkušební vydání. Čtení zhruba na 5 minut. Sekce AI tentokrát pokrývá celý minulý týden, běžně jen poslední den.",
+  "sections": [
+    {
+      "title": "Co hýbe republikou",
+      "items": [
+        {
+          "title": "Elektřina od ledna mírně zdraží",
+          "text": "Regulovaná část ceny elektřiny, tedy poplatky, které neurčuje dodavatel, vzroste od nového roku v průměru asi o 2,8 %. O kolik se změní celý účet, záleží i na ceně silové elektřiny ve tvém tarifu.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/ekonomika/cesi-si-za-energie-pristi-rok-priplati-na-vine-je-napjata-situace-na-trhu_2612190740_bod"}],
+          "date": "19. 12."
+        },
+        {
+          "title": "Voda od ledna dražší o 2 až 15 %",
+          "text": "Vodné a stočné od ledna roste ve většině regionů, typicky o 2 až 15 procent. Plánované zvýšení poplatku za podzemní vodu zatím v cenících není, takže během roku může přijít další zdražení.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/domaci/lide-si-od-ledna-priplati-za-vodu-pozdeji-cenu-zvysi-i-zdrazeni-podzemnich-vod-380613"}],
+          "date": "20. 12."
+        },
+        {
+          "title": "Kyberútok na Orlen Unipetrol",
+          "text": "Skupina Orlen potvrdila kybernetický útok na Unipetrol. Podle firmy je na čerpacích stanicích paliva dost a velkoobchodní výdejní terminály v Polsku už znovu fungují.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/ekonomika/orlen-po-kybernetickem-utoku-obnovil-provoz-velkoobchodnich-vydejnich-terminalu_2612180943_mst"}],
+          "date": "18. 12."
+        },
+        {
+          "title": "Na severní Moravě se zvedají potoky",
+          "text": "ČHMÚ v neděli varoval, že horské potoky na Šumpersku a Vsetínsku mohou dosáhnout prvního povodňového stupně. Současně platí výstraha před silným větrem.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-domov/horske-potoky-na-sumpersku-a-vsetinsku-mohou-vystoupat-na-prvni-povodnovy-stupen_2612201323_tkp"}],
+          "date": "20. 12."
+        },
+        {
+          "title": "Zemřel Petr Nováček",
+          "text": "Dlouholetý komentátor Českého rozhlasu zemřel ve věku 80 let.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-domov/zemrel-dlouholety-komentator-ceskeho-rozhlasu-petr-novacek-bylo-mu-80-let_2612201131_tez"}],
+          "date": "20. 12."
+        }
+      ]
+    },
+    {
+      "title": "Co hýbe světem",
+      "items": [
+        {
+          "title": "EU a Indie podepsaly dohodu o volném obchodu",
+          "text": "Dohoda, o které se jednalo od roku 2007, byla podepsána 16. prosince v Bruselu a zbývá ji ratifikovat. Ruší naprostou většinu cel mezi trhy, které dohromady tvoří zhruba čtvrtinu světové populace.\n\nIndie během 5 až 10 let (podle typu pohonu) sníží clo na evropská auta ze 110 % na 10 % s roční kvótou 250 000 vozů. EU omezí dovoz indické oceli a ponechá si své potravinové i průmyslové normy. Indie neotevře trh se základními potravinami.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-svet/co-prinasi-obchodni-dohoda-eu-a-indii-matka-vsech-dohod-se-vyjednavala-20-let_2612201642_bod"}],
+          "date": "20. 12."
+        },
+        {
+          "title": "Ukrajina znovu zasáhla Krymský most",
+          "text": "Po nových útocích se zastavil provoz na mostě spojujícím Krym s Ruskem a podle zpráv byl zasažen i sklad ropy v Kerči. Kyjev útok potvrdil, rozsah škod zatím není známý. Ruské údery na Záporoží si podle ČT24 za 24 hodin vyžádaly čtyři mrtvé a 65 zraněných.",
+          "sources": [
+            {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-znovu-cilila-na-krymsky-most-rusove-utocili-v-charkove-380625"},
+            {"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-svet/online-ukrajina-znovu-zautocila-na-krymsky-most-rozsah-skod-zatim-neni-znamy_2612200737_tez"}
+          ],
+          "date": "20. 12."
+        },
+        {
+          "title": "Výbuchy v srbské zbrojovce připisují ruské GRU",
+          "text": "New York Times s odkazem na americké a spojenecké zpravodajce píše, že za výbuchy v továrně na výbušniny v srbském Bariči stojí ruská vojenská rozvědka GRU. Srbské úřady oficiální příčinu nezveřejnily a prokuratura případ vyšetřuje. Stejné službě se připisují i Vrbětice.",
+          "sources": [
+            {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/za-srbskymi-explozemi-stoji-ruska-gru-pise-americky-denik-380620"},
+            {"name": "iROZHLAS", "url": "https://www.irozhlas.cz/zpravy-svet/vrbetice-i-skripal-sabotazi-ruske-gru-pribyva-srbska-tovarna-muze-byt-podle_2612201320_pik"}
+          ],
+          "date": "19.–20. 12."
+        },
+        {
+          "title": "Rok 2027 může být nejteplejší v historii měření",
+          "text": "Britský Met Office předpovídá pro rok 2027 globální teplotu zhruba 1,7 °C nad předindustriální úrovní, tedy asi o 0,15 °C víc než rekordní rok 2024. Rozpětí prognózy je 1,58 až 1,82 °C, takže i spodní odhad by rekord překonal. Část vědců podle šéfa týmu výsledek opravdu zaskočil.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/veda/rok-2027-by-mohl-byt-nejteplejsim-v-historii-mereni-vedce-prekvapuje-tempo-oteplovani-380407"}],
+          "date": "13. 12."
+        },
+        {
+          "title": "V Egyptě našli neporušenou hrobku starou 3 500 let",
+          "text": "Archeologové v Egyptě objevili hrobku, kterou za tisíciletí nikdo nenarušil.",
+          "sources": [{"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/clanek/svet/archeologove-objevili-v-egypte-neporusenou-hrobku-starou-3500-let-380492"}]
+        },
+        {
+          "title": "Peking zrušil premiéru třetí Duny",
+          "text": "Čínské úřady podle zpráv zrušily premiéru filmu Duna: Část třetí. Údajně jim vadil kostým inspirovaný rouchem dalajlámy.",
+          "sources": [{"name": "iROZHLAS", "url": "https://www.irozhlas.cz/kultura/film/peking-zrusil-premieru-treti-duny-uradum-se-udajne-nelibi-kostym-inspirovany_2612191110_bod"}],
+          "date": "19. 12."
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI vydala GPT-6.3 Astra",
+          "text": "Model je podle stránky s vydáními OpenAI dostupný od 11. prosince. Simon Willison ho po prvních dnech používání označuje za mimořádně silný v tvorbě videa a 3D modelování.",
+          "sources": [
+            {"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"},
+            {"name": "přehled vydání 2026", "url": "https://masaischool.com/blog/ai-model-releases-2026-timeline"}
+          ],
+          "date": "11. 12."
+        },
+        {
+          "title": "Gemini Helium a GPT-Live-1.2",
+          "text": "Google 18. prosince zpřístupnil v API model Gemini Helium. Podrobnosti o jeho schopnostech zatím nemám. Ve stejný den vydala OpenAI GPT-Live-1.2, model pro plynulý obousměrný videohovor v reálném čase.",
+          "sources": [{"name": "přehled vydání 2026", "url": "https://masaischool.com/blog/ai-model-releases-2026-timeline"}],
+          "date": "18. 12."
+        },
+        {
+          "title": "Mistral 5 Nano a Flash ve veřejném preview",
+          "text": "Francouzský Mistral pustil do veřejného preview dvě menší verze nové generace modelů.",
+          "sources": [{"name": "přehled vydání 2026", "url": "https://masaischool.com/blog/ai-model-releases-2026-timeline"}],
+          "date": "17. 12."
+        },
+        {
+          "title": "Názor: dva tábory uživatelů AI",
+          "text": "Maciej Cegłowski upozorňuje na rozdělení mezi lidmi, kteří AI používají na programování, a těmi, kdo s ní pracují jen s textem.",
+          "sources": [{"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"}],
+          "date": "19. 12."
+        }
+      ]
+    }
+  ],
+  "footer": "Shrnutí jsou napsaná vlastními slovy z veřejných zdrojů. Celé články najdeš v odkazech. Politika je zařazená jen jako událost s konkrétním důsledkem."
+}

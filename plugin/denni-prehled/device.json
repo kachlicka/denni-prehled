@@ -1,0 +1,31 @@
+{
+  "title": "Denní přehled",
+  "description": "Nejnovější vydání se stahuje samo při uspání. Tady je archiv.",
+  "version": "1.0.0",
+  "browse": {
+    "format": "json",
+    "url": "https://raw.githubusercontent.com/kachlicka/denni-prehled/main/index.json",
+    "items": "editions",
+    "page_size": 10,
+    "fields": {
+      "title": "title",
+      "author": "summary",
+      "id": "id",
+      "url": "url"
+    }
+  },
+  "download": {
+    "url": "{url}",
+    "dest_dir": "/Prehledy",
+    "filename": "Prehled {id}.epub"
+  },
+  "events": {
+    "sleep.enter": {
+      "download": {
+        "url": "https://raw.githubusercontent.com/kachlicka/denni-prehled/main/latest.epub",
+        "dest": "/Denni prehled.epub"
+      },
+      "toast": "Denní přehled stažen"
+    }
+  }
+}
