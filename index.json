@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "id": "2026-12-23",
+   "title": "středa 23. prosince 2026",
+   "summary": "Co hýbe republikou, Co hýbe světem, AI, Názory a souvislosti",
+   "url": "https://raw.githubusercontent.com/kachlicka/denni-prehled/main/editions/2026-12-23.epub",
+   "size": 10004
+  },
+  {
    "id": "2026-12-22",
    "title": "úterý 22. prosince 2026",
    "summary": "Co hýbe republikou, Co hýbe světem, AI",
