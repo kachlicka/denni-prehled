@@ -1,0 +1,151 @@
+{
+  "title": "Denní přehled",
+  "subtitle": "pátek 25. prosince 2026",
+  "id": "urn:denni-prehled:2026-12-25",
+  "date": "2026-12-25",
+  "lang": "cs",
+  "intro": "První sváteční příměří na Ukrajině se do pátečního odpoledne obešlo bez velkých dálkových útoků a Donald Trump chce podepsat zákon omezující vývoz čipů.",
+  "sections": [
+    {
+      "title": "Co hýbe republikou",
+      "items": [
+        {
+          "title": "Odškodné za nezákonné sterilizace jen do 4. ledna",
+          "text": "Ženy, které byly v letech 1966 až 2012 protiprávně sterilizovány, mohou o jednorázových 300 tisíc korun požádat nejpozději 4. ledna 2027. Lhůta se už jednou prodlužovala a další odklad ministerstvo zdravotnictví neplánuje.\n\nPřišlo zatím 3026 žádostí, vyřízeno je 2426 a vyplaceno zhruba 403,5 milionu korun. Při přípravě zákona přitom úřad čekal asi 400 oprávněných žen. Romské a lidskoprávní organizace i ombudsman mu vytýkali, že nedodržuje lhůty a jako důkaz uznává jen zdravotnickou dokumentaci.",
+          "sources": [
+            {
+              "name": "iROZHLAS",
+              "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez"
+            }
+          ],
+          "date": "25. 12."
+        },
+        {
+          "title": "Na Štědrý den hořelo nejméně za tři roky",
+          "text": "Hasiči vyjeli ke 47 požárům, loni jich bylo 76 a předloni 65. Zranilo se při nich 12 lidí. Všech výjezdů bylo 393, tedy o 127 méně než před rokem.\n\nPříčinou několika požárů byly adventní věnce a stromky, mimo jiné v Brně-Ivanovicích. V Jablonci nad Nisou museli kvůli hořícímu bytu evakuovat 13 lidí, roli tam podle prvních informací sehrála prskavka na stromku.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/domaci/na-stedry-den-bylo-nejmene-pozaru-za-tri-roky-380743"
+            }
+          ],
+          "date": "24. 12."
+        },
+        {
+          "title": "Vánoční SMS mizí, data rostou",
+          "text": "Na Štědrý den odešlo v síti T-Mobile 3,6 milionu SMS, o 22 % méně než loni. U Vodafonu klesly o 17 %. Telefonních hovorů ubylo u obou operátorů o 7 %.\n\nDatový provoz naopak stoupl o 8 % u T-Mobilu a o 19 % u Vodafonu. Lidé si podle Vodafonu stále častěji píší a volají přes WhatsApp, Messenger a podobné aplikace.",
+          "sources": [
+            {
+              "name": "iROZHLAS",
+              "url": "https://www.irozhlas.cz/zpravy-domov/lide-si-na-stedry-den-volali-mene-nez-loni-rekordne-vyuzivali-socialni-site-a_2612251821_lhv"
+            }
+          ],
+          "date": "25. 12."
+        }
+      ]
+    },
+    {
+      "title": "Co hýbe světem",
+      "items": [
+        {
+          "title": "Příměří na Ukrajině se zatím obešlo bez velkých úderů",
+          "text": "První z domluvených klidů zbraní měl skončit v pátek ve 22:01. Podle amerického velitelství v Evropě je to první takové období od začátku invaze v únoru 2022, kdy žádná strana neútočila na velké vzdálenosti.\n\nNa frontě ale klid nebyl úplný. Ukrajinský generální štáb napočítal za čtvrtek nejméně 99 střetů a Kyjev hlásí za 24 hodin dva mrtvé a 14 zraněných. Moskva za stejnou dobu viní Ukrajinu z 3210 porušení. Putin přesto řekl, že obě strany příměří v zásadě dodržují.\n\nDalší dvě mají platit od 30. prosince do 1. ledna a od 5. do 7. ledna, vždy od 22:01 našeho času.",
+          "sources": [
+            {
+              "name": "iROZHLAS",
+              "url": "https://www.irozhlas.cz/zpravy-svet/online-rodiny-na-obou-stranach-travi-vanoce-o-neco-pokojneji-primeri-je-podle_2612251600_bva"
+            },
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/prvni-svatecni-primeri-na-ukrajine-vstoupilo-do-druhe-poloviny-urady-v-zaporozi-hlasi-zranene-380741"
+            }
+          ],
+          "date": "25. 12."
+        },
+        {
+          "title": "Nad Finskem šlo zřejmě o ruskou střelu s náloží",
+          "text": "Nový vývoj ke středečnímu sestřelu: finský prezident Alexander Stubb v pátek uvedl, že objekt byl s vysokou pravděpodobností ruská střela s plochou dráhou letu a nesla nálož. Původně se uvažovalo i o dronu.\n\nPodle Stubba nic nenasvědčuje tomu, že by šlo o úmyslný čin proti Finsku. Šéf NATO Mark Rutte slíbil posílit obranu východního křídla aliance.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela-s-nalozi-rekl-prezident-stubb-380745"
+            }
+          ],
+          "date": "25. 12."
+        },
+        {
+          "title": "Trump zákon o vývozu čipů podepíše",
+          "text": "Ještě ve středu nechával prezident otevřené, jestli zákon vetuje. Teď stanici NBC News řekl, že ho podepíše, i když podle něj může způsobit mnoho problémů. Termín neuvedl.\n\nKongres díky zákonu získá slovo při povolování vývozu pokročilých čipů a spojencům, kteří neomezí prodej výrobních strojů do Číny, hrozí americká omezení. Peking ohlásil rozhodná protiopatření, konkrétní ale nebyl.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-hodla-podepsat-zakon-omezujici-vyvoz-cipu-peking-pohrozil-protiopatrenim-380744"
+            }
+          ],
+          "date": "24.–25. 12."
+        },
+        {
+          "title": "USA zvažují vojenský zásah na Kubě",
+          "text": "Rozhodnout se má v příštích týdnech, řekl Donald Trump stanici NBC News. Jak by zásah vypadal, podle svých slov zatím neví. Havana tvrdí, že pro něj není důvod, a prezident Miguel Díaz-Canel vyzval armádu ke zvýšení bojové připravenosti.\n\nSpojené státy letos až na výjimky zakázaly dovoz ropy na ostrov, který kvůli tomu trpí rozsáhlými výpadky elektřiny. Diplomatické vztahy s Kubou přerušila v polovině prosince Kolumbie a teď i Trinidad a Tobago.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/washington-rozhodne-o-zasahu-na-kube-v-pristich-tydnech-rekl-trump-380740"
+            }
+          ],
+          "date": "24.–25. 12."
+        },
+        {
+          "title": "Sníh a laviny odřízly obce v Tyrolsku",
+          "text": "Po silnici se nedá dostat do Prägratenu am Grossvenediger, kde je odříznuto asi 1100 lidí, ani do Obergurglu a Zwieselsteinu. V části Tyrolska napadlo během noci na pátek a během dne až půl metru sněhu a platí čtvrtý z pěti stupňů lavinového nebezpečí.\n\nRychlé otevření silnic úřady nečekají, protože oteplení riziko lavin zvyšuje. Husté sněžení hrozí i v Salcbursku a Štýrsku, v Dolních Rakousích prudký déšť.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/rakousko-zasahlo-snezeni-v-tyrolsku-je-nekolik-obci-odriznuto-od-sveta-380746"
+            }
+          ],
+          "date": "25. 12."
+        },
+        {
+          "title": "Záplavy v Kinshase mají 115 obětí",
+          "text": "V hlavním městě Konžské demokratické republiky zahynulo při záplavách tento týden 115 lidí, z toho 81 ve středu a ve čtvrtek. Napsala to agentura Reuters, víc podrobností krátká zpráva neobsahuje.",
+          "sources": [
+            {
+              "name": "ČT24",
+              "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+            }
+          ],
+          "date": "25. 12."
+        }
+      ]
+    },
+    {
+      "title": "Názory a souvislosti",
+      "items": [
+        {
+          "title": "Kamery na značky zapomenou, k čemu je policie používala",
+          "text": "Joseph Cox z 404 Media popisuje nenápadnou změnu u americké firmy Flock, která policii dodává kamery čtoucí poznávací značky. Prvního ledna 2027 firma nevratně smaže záznamy o vyhledávání starší než dva roky. Nejde o snímky aut, ale o údaje, kdy policie značku hledala a jaký důvod uvedla. Dosud je Flock uchovával bez omezení.\n\nCox v nich vidí hlavní nástroj veřejné kontroly. Díky žádostem o tyto záznamy vyšlo najevo, že policisté vyhledávali pro imigrační úřad ICE, že texaský policista hledal po celé zemi ženu po potratu a že jiní systémem pronásledovali bývalé partnery. Některá města pak s firmou ukončila smlouvu.\n\nFlock změnu vysvětluje rozdílnými zákony: Virginie prý nařizuje mazání po dvou letech, Utah naopak uchování po dobu pěti let. Úřady si mohou záznamy předem stáhnout.\n\nPoznámka: Pokud Utah opravdu chce pět let, pak dvouletá lhůta pro všechny není zákonná nutnost, ale volba firmy. Obecné ponaučení platí i jinde: u každého sledovacího systému se vyplatí ptát nejen na to, jak dlouho drží data o lidech, ale i jak dlouho drží data o těch, kdo se dívají.\n\nSlabiny: Autor má na věci vlastní zájem, protože na těchto záznamech stojí nejznámější kauzy jeho redakce. Znění obou zákonů text přebírá od firmy. Neříká ani, kolik záznamů zmizí a kolik si jich úřady nebo aktivisté už uložili.",
+          "sources": [
+            {
+              "name": "404 Media",
+              "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/"
+            }
+          ],
+          "date": "18. 12."
+        },
+        {
+          "title": "S AI by hit Beat Saber vznikl za pár dní, tvrdí jeho tvůrce",
+          "text": "Michal Mančař z CzechCrunche mluvil s Jánem Ilavským, jedním ze tří tvůrců české hry Beat Saber. Ilavský tvrdí, že s dnešní umělou inteligencí by téměř přesná podoba jejich hitu vznikla za pár dní a jednoduchá kopie za pár minut.\n\nOpírá se o vlastní pokus. Prototyp No Flat Ground, sjezd na kole italským městečkem, postavil za dva dny a asi za 400 korun. Bez AI by to podle jeho odhadu trvalo pětičlennému týmu zhruba měsíc. Kód už dopodrobna neřeší, důležitá je podle něj dobře navržená architektura, a pracuje na několika projektech naráz.\n\nČeká vlnu her od jednotlivců a malých týmů, část z nich nekvalitních. Konec vývojářů ale nepředpovídá: dál budou potřeba lidé, kteří mají nad hrou kontrolu a žijí s ní měsíce až roky. Dotáhnout projekt velikosti jeho prototypu by trvalo asi tři měsíce.\n\nPoznámka: Právě poměr dvou dnů a tří měsíců je na textu nejcennější a platí i pro návrh aplikací. Zlevnil první funkční pokus, ne dotažení. A napodobit hru, kterou už někdo vymyslel a vyladil, je jiný úkol než přijít s ní první.\n\nSlabiny: Vše stojí na jednom prototypu velmi zkušeného autora, který tu zároveň ukazuje vlastní hru. Do 400 korun se nepočítá jeho čas. Odhad pro tým bez AI nikdo neověřil a hráči ani kritici AI v herním oboru slovo nedostali. Titulek o „pár dnech“ je navíc odvážnější než to, co Ilavský v textu popisuje.",
+          "sources": [
+            {
+              "name": "CzechCrunch",
+              "url": "https://cc.cz/ceska-hra-vydelala-miliardy-korun-s-umelou-inteligenci-by-dnes-vznikla-za-par-dni-rika-jeji-tvurce/"
+            }
+          ],
+          "date": "21. 12."
+        }
+      ]
+    }
+  ],
+  "footer": "Shrnutí jsou napsaná vlastními slovy z veřejných zdrojů. Celé články najdeš v odkazech."
+}
