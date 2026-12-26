@@ -1,0 +1,303 @@
+{
+ "title": "Sobotní přehled",
+ "subtitle": "sobota 26. prosince 2026",
+ "id": "urn:denni-prehled:2026-12-26",
+ "date": "2026-12-26",
+ "lang": "cs",
+ "intro": "Hodinu po skončení vánočního příměří zasáhly Kyjev ruské rakety a reforma platů ve veřejné sféře se odkládá nejdřív na únor.",
+ "quiet": "Hledání ke zbraním a zálohám ani k tréninku nepřineslo nic nového, co by šlo ověřit; archiv Alana Couzense se ale načetl jen v kopii z konce listopadu a část cyklistických webů a novinky o AI se dnes ověřit nepodařilo.",
+ "sections": [
+  {
+   "title": "Co hýbe republikou",
+   "items": [
+    {
+     "title": "Nové platy ve veřejné sféře až od února",
+     "text": "Reforma odměňování státních zaměstnanců nezačne platit v lednu, jak vláda plánovala, ale nejdřív v únoru. Senát ji totiž zatím neprojednal. Do té doby se platí podle dosavadních pravidel a výplaty podle ministra práce Aleše Juchelky ohrožené nejsou.\n\nNejnižší tarif se má nově odvíjet od minimální mzdy, ubude platových stupňů a skončí zaručené platy. Ve veřejném sektoru pracuje asi 585 tisíc lidí, pedagogů se změny netýkají. Minimální mzda bude 24 900 korun.\n\nZpoždění potká i změny podpory v nezaměstnanosti a zákon o práci přes platformy, tedy třeba u kurýrů.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reforma-platu-ve-verejne-sfere-nabrala-zpozdeni-380748"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Testy v autoškolách dostanou videootázky",
+     "text": "V polovině ledna zpřístupní ministerstvo dopravy na webu novou sadu otázek pro osobní auta. Přibydou videa s mimořádnými situacemi a otázky na železniční přejezdy, dvanáct zastaralých nebo nejasných otázek zmizí. Bodování se nemění: 25 otázek a nejméně 43 z 50 bodů.\n\nU nákladních aut a autobusů se zkouška mění už 1. ledna. Ústních otázek bude 40 místo 45 a místo pouček z 90. let se mají víc týkat asistenčních systémů a alternativních pohonů.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-domov/testy-do-autoskol-cekaji-zmeny-nektere-otazky-zmizi-nove-budou-reagovat-na_2612260500_vdv"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Část nových plotů po povodních musí pryč",
+     "text": "Někteří lidé na severovýchodě země, kteří po předloňských povodních opravili domy i oplocení, teď zjišťují, že ploty budou muset zbourat. Při další velké vodě by bránily odtoku. Často za ně dali přes sto tisíc korun.\n\nKolika domů se to týká a do kdy mají ploty zmizet, textová část reportáže neuvádí.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nove-ploty-po-povodnich-musi-nekteri-majitele-zbourat-brani-odtoku-vody-380751"
+      }
+     ],
+     "date": "25. 12."
+    }
+   ]
+  },
+  {
+   "title": "Co hýbe světem",
+   "items": [
+    {
+     "title": "Hodinu po konci příměří dopadly na Kyjev rakety",
+     "text": "Osmačtyřicetihodinový klid zbraní skončil v pátek ve 22:01 a zhruba za hodinu už v Kyjevě zněly výbuchy. Podle sobotního souhrnu ukrajinských úřadů zahynul jeden člověk a nejméně 14 lidí je zraněných. Oběť hlásí i Záporožská oblast.\n\nPoškozený je pětipatrový obytný dům a objekt kritické infrastruktury. Velké části levého břehu Dněpru a části pravého netekla voda.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-soboty-26-prosince-380764"
+      },
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-skonceni-vanocniho-primeri-se-v-kyjeve-ozvaly-vybuchy-380754"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Úlomky rakety zabily v Rijádu dvě ženy",
+     "text": "Saúdskoarabská obrana v sobotu zachytila nad hlavním městem raketu, kterou připisuje jemenským hútíům. Trosky zabily Egypťanku a Syřanku, zraněných je podle agentury AP asi 24.\n\nHútíové tvrdí, že mířili na dvě elektrárny, a hrozí dalšími útoky, dokud Saúdská Arábie neukončí nálety a blokádu jejich přístavů. Je to první smrtelný útok v Rijádu od října, kdy na tamním letišti zahynulo 14 lidí. Boje v Jemenu se obnovily letos v červenci po čtyřech letech relativního klidu.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/ulomky-rakety-pripisovane-hutium-v-rijadu-zabily-dva-lidi-a-dalsi-zranily-380763"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "U Kuby se objevila americká válečná loď",
+     "text": "Nový vývoj kolem možného amerického zásahu: během svátků natočili cestující z výletní lodi u kubánského pobřeží plavidlo amerického námořnictva Hershel „Woody“ Williams. Zprávu přinesla agentura Reuters.\n\nO případném zásahu chce Donald Trump podle dřívějšího vyjádření rozhodnout v příštích týdnech.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-soboty-26-prosince-380764"
+      },
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/washington-rozhodne-o-zasahu-na-kube-v-pristich-tydnech-rekl-trump-380740"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Bangladéš čeká návrat svržené premiérky",
+     "text": "Tisíce příznivců Hasíny Vadžídové vyšly do ulic, v okrese Farídpur házeli zápalné lahve a ničili mýtné budky. Vadžídová se chce v pondělí vrátit z indického exilu, i když ji doma odsoudili k trestu smrti za potlačení protestů v roce 2024. Tehdy podle OSN zemřelo asi 1400 lidí.\n\nÚřady trvají na tom, že rozsudek platí a lhůta na odvolání vypršela. Střety kolem ohlášeného návratu už mají na dvě desítky obětí.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-bangladesi-protestovaly-tisice-priznivcu-expremierky-vadzidove-380757"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Boko Haram zabil v Čadu 56 vojáků",
+     "text": "Čtvrteční útok islamistické skupiny potvrdila podle agentury AFP armáda. Dalších 145 vojáků je zraněných.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Sesuvy v Ekvádoru mají nejméně 17 obětí",
+     "text": "Půda se po vydatných deštích utrhla na severozápadním pobřeží země, uvedla agentura Reuters.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Jižní Korea chystá ponorku na jaderný pohon",
+     "text": "Práce mají začít brzy, řekl podle agentury Reuters prezident I Če-mjong. O dodávkách jaderného paliva Soul jedná se Spojenými státy.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+      }
+     ],
+     "date": "26. 12."
+    }
+   ]
+  },
+  {
+   "title": "Názory a souvislosti",
+   "items": [
+    {
+     "title": "Nápady od AI biology rozdělily, peníze na jejich ověření ještě víc",
+     "text": "James O'Donnell z MIT Technology Review popisuje, jak vědce rozdělilo přes 250 neověřených biologických hypotéz, které firma Anthropic zveřejnila. Navrhl je její model Claude při procházení genetických dat. Spor se podle autora netočí hlavně kolem kvality, ale kolem peněz a nezávislosti.\n\nAnthropic totiž nabízí vědcům až 120 tisíc dolarů na ověření jedné hypotézy, celkem až 100 milionů. Výsledky mají zveřejnit do půl roku, do obsahu prý firma mluvit nebude. Genomik Tom Ellis z Imperial College odhaduje, že za takový čas a peníze zhruba 90 % hypotéz ověřit nejde, protože se týkají organismů, které laboratoře běžně nestudují.\n\nO hodnotě nápadů se názory rozcházejí. Genetik Michael Eisen z Berkeley je přirovnává k silným návrhům disertací, profesor z Johns Hopkins mluví o banalitách. Několik vědců navíc firmu podezírá, že čerpala z jejich konverzací s modelem. Pracovník Anthropicu to v jednom případě popřel a doložené to není.\n\nPoznámka: Tenhle přehled sestavuje právě model Claude od Anthropicu, takže shrnutí čti s tím vědomím. Podstatné mi přijde, že vymýšlet hypotézy zlevnilo, ale pokusy ne. Kdo platí pokusy, ten spolurozhoduje, co se bude zkoumat.\n\nSlabiny: Část kritiků zůstává beze jména a Anthropic redakci neodpověděl. Text neříká, jestli se už některá hypotéza potvrdila, ani podle čeho se z 60 tisíc návrhů předložených lidem vybralo 690 pro užší posouzení.",
+     "sources": [
+      {
+       "name": "MIT Technology Review",
+       "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+      }
+     ],
+     "date": "21. 12."
+    },
+    {
+     "title": "Státnímu IT chybí hlavně předvídatelnost, říká jeho bývalý šéf",
+     "text": "Jan Sedlák z Lupy vyzpovídal Vladimíra Dzurillu, který dřív jako vládní zmocněnec řídil digitalizaci a vedl státní IT podniky NAKIT a SPCSS. Dnes šéfuje české pobočce Asseco Central Europe, která státu software dodává.\n\nNejvětší potíž vidí v tom, že se pravidla mění za běhu. Když stát zakázku zadá a po pár letech z ní kus převede na vlastní podnik, dodavatel by ji podle něj příště nacenil jinak, nebo se nepřihlásil. Kdo má být silnější, zda digitální agentura, nebo státní podnik, pokládá za méně důležité než jasně rozdělené role.\n\nStát má také umět sám napsat zadání a řídit projekt, podobně jako banka. Za výsledek má ručit ministr: zmocněnec nad ministerstvy žádnou přímou moc neměl. Zpoždění e-Legislativy, která běží od roku 2018, přičítá hlavně tomu, že každý úřad tvoří zákony jiným postupem. Připouští ale, že i dodavatelé mohli být rychlejší.\n\nPoznámka: Poslední příklad platí obecně. Nástroj, který má sjednotit práci několika úřadů, nejde navrhnout dřív, než se úřady shodnou na postupu. Software takovou neshodu jen zviditelní.\n\nSlabiny: Dzurilla má na věci přímý zájem. Předvídatelné zakázky, které se nevracejí státním podnikům, jsou výhodné pro jeho zaměstnavatele a na e-Legislativě Asseco pracuje. Rozhovor to výslovně neotevírá, neuvádí konkrétní zakázky firmy a tvrzení stojí na osobní zkušenosti, ne na dokumentech.",
+     "sources": [
+      {
+       "name": "Lupa.cz",
+       "url": "https://www.lupa.cz/clanky/andrej-babis-me-znovu-lakal-ale-odmitl-jsem-v-soukromem-sektoru-je-mi-skvele-rika-byvaly-sef-statniho-it/"
+      }
+     ],
+     "date": "22. 12."
+    }
+   ]
+  },
+  {
+   "title": "Kola s beranem",
+   "items": [
+    {
+     "title": "Britský Bird má první gravel, rám je z katalogu",
+     "text": "Značka známá horskými koly představila model Aerelon. Pojme pláště až 55 mm široké, kabely vede vnitřkem přes hlavové složení a spojky hadic mají usnadnit servis. Hmotnost článek neuvádí.\n\nBird otevřeně říká, že rám vybral z katalogu výrobce a s továrnou ho upravil podle svých požadavků. Dává na něj doživotní záruku. S elektronickým řazením Shimano Di2 stojí od 2995 liber, se SRAM XPLR od 3045 liber.",
+     "sources": [
+      {
+       "name": "road.cc",
+       "url": "https://road.cc/offroad/tech-news/after-a-difficult-time-in-the-british-cycling-market-bird-cycleworks-diversifies-with-its-first-ever-gravel-bike-complete-with-an-open-mould-frame"
+      }
+     ],
+     "date": "23. 12."
+    },
+    {
+     "title": "Jeden převodník míří i na silnici",
+     "text": "Warren Rossiter z BikeRadaru v ohlédnutí za rokem píše, že mu na silnici možná začne stačit jediný převodník. Přesvědčily ho hlavně třináctirychlostní sady: Cannondale Synapse Lab71 se SRAM Red XPLR AXS, převodníkem 44 zubů a kazetou 10–46 a také Vielo R+1 s Campagnolo Record.\n\nSám si teď staví kolo se SRAM Force XPLR AXS, převodníkem 48 a kazetou 10–36. Je to zkušenost jednoho testera, ne měření.",
+     "sources": [
+      {
+       "name": "BikeRadar",
+       "url": "https://www.bikeradar.com/features/opinion/bike-tech-trends-that-surprised-and-impressed-me-in-2026"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Silniční pláště 35 mm: víc pohodlí za pár gramů",
+     "text": "Stejný autor jezdil od března na Continental GP5000 S TR v šířce 35 mm. Podle něj tlumí drobné nerovnosti, dobře drží a díky nižšímu tlaku lépe odolávají defektům. Proti běžným 28 až 30 mm jsou o něco těžší, což mu za to stojí.",
+     "sources": [
+      {
+       "name": "BikeRadar",
+       "url": "https://www.bikeradar.com/features/opinion/bike-tech-trends-that-surprised-and-impressed-me-in-2026"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Zadní radary dospěly, tvrdí tester",
+     "text": "Nejlepší, co Rossiter zkoušel, je Garmin RearVue 820 ve spojení s novějšími počítači Edge. Lezyne Radar Drive Pro 300 je podle něj skoro stejně dobrý a levnější. První generace z roku 2015 přitom byla nespolehlivá.",
+     "sources": [
+      {
+       "name": "BikeRadar",
+       "url": "https://www.bikeradar.com/features/opinion/bike-tech-trends-that-surprised-and-impressed-me-in-2026"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Dvaatřicetipalcový gravel vyjde 7. ledna",
+     "text": "Rossiter už zkouší cenově dostupnější gravel na 32palcových kolech, který se má v lednu představit. K novému rozměru byl skeptický, po testu modelu Singular Pterodactyl ale píše, že se kola hladce valí, dobře drží ve stoupání a na delších trasách jsou rychlejší. Připouští, že rozměr jezdce rozděluje.",
+     "sources": [
+      {
+       "name": "BikeRadar",
+       "url": "https://www.bikeradar.com/features/opinion/bike-tech-trends-that-surprised-and-impressed-me-in-2026"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Garmin před Vánoci: novinky hlavně pro nejnovější řadu",
+     "text": "Hodinky Fenix 9, Enduro 4 a Marq třetí generace dostaly verzi 8.26. Přidává tréninky Garmin Coach pro začínající a rekreační cyklisty, hlasové ohlášení okruhu a zadržení oznámení během intenzivních intervalů. Edge Explore 3 má verzi 11.07 s přesnějším odhadem výdrže baterie.\n\nEdge 1040 ani Enduro 3 týdenní přehled aktualizací nezmiňuje.",
+     "sources": [
+      {
+       "name": "the5krunner",
+       "url": "https://the5krunner.com/2026/12/26/27-deep-dive-feature-files-week-ending-26-december-2026/"
+      }
+     ],
+     "date": "26. 12."
+    },
+    {
+     "title": "Zaschlý tmel z bezdušáku dostane ven teplo",
+     "text": "Lucas Winzenburg z Bikepacking.com popisuje postup, který mu fungoval na rok starém tmelu. Plášť obrátil naruby, po kouscích asi 15 cm ho nahříval horkovzdušnou pistolí a změklý tmel seškrábl tvrdou plastovou stěrkou. Dva pláště vyčistil zhruba z 90 % za necelou půlhodinu.\n\nPistolí je potřeba stále pohybovat, aby se plášť nepoškodil. Autor radí dobře větrat a vzít si masku proti výparům.",
+     "sources": [
+      {
+       "name": "Bikepacking.com",
+       "url": "https://bikepacking.com/plan/remove-dried-tubeless-sealant/"
+      }
+     ],
+     "date": "23. 12."
+    }
+   ]
+  },
+  {
+   "title": "UX",
+   "items": [
+    {
+     "title": "Inzeráty na UX výzkum chtějí pořád tři metody",
+     "text": "Jakob Nielsen rozebírá analýzu 3719 pracovních inzerátů z června až prosince, kterou připravil Brian Utesch. Moderované testování použitelnosti chce 58 % z nich, dotazníky 41 % a rozhovory 35 %. Produktová analytika je jen ve 12 %, devět z padesáti Nielsenových metod v žádném.\n\nNielsen z toho vyvozuje, že firmy nemohou žádat metody, které neznají. Doporučuje najímat podle úsudku, ne podle délky seznamu metod.",
+     "sources": [
+      {
+       "name": "UX Tigers",
+       "url": "https://www.uxtigers.com/post/ux-roundup-20261221"
+      }
+     ],
+     "date": "21. 12."
+    },
+    {
+     "title": "Ukazatel spotřeby AI přidá stres, neušetří",
+     "text": "Nielsen shrnuje studii výzkumníků z New York University a Microsoftu. V pokusu se 135 lidmi viditelný měřič zvýšil obavy ze spotřeby z 3,0 na 3,6 na sedmibodové škále a lidé o 49 % častěji přepínali modely. Útrata ani počet zablokování se průkazně nezměnily.\n\nDoporučovač modelu si přitom 68 % lidí vybralo jako nejoblíbenější, jeho rady ale přijali jen v 5,4 % případů. Nielsen navrhuje ukazovat zbývající kredit v úkolech, například „ještě asi čtyři dlouhé odpovědi“.",
+     "sources": [
+      {
+       "name": "UX Tigers",
+       "url": "https://www.uxtigers.com/post/ux-roundup-20261221"
+      }
+     ],
+     "date": "21. 12."
+    },
+    {
+     "title": "Předmět na stole místo ovladače",
+     "text": "Prototyp MidasTUI pro brýle Meta Quest 3 nechá člověka ukázat, jak chce běžnou věc na stole používat, a AI z pohybu odhadne, zda má být třeba myší, nebo otočným knoflíkem. U nových uživatelů se trefila v 81 % případů, po dvou až třech ukázkách v 98 %.\n\nV testu s pouhými deseti lidmi dopadl v hodnocení použitelnosti lépe než gesta ve vzduchu (73 ku 58 bodům), práce ale trvala o 17 % déle. Nielsen vytýká, že chybí srovnání s obyčejnou myší.",
+     "sources": [
+      {
+       "name": "UX Tigers",
+       "url": "https://www.uxtigers.com/post/ux-roundup-20261221"
+      }
+     ],
+     "date": "21. 12."
+    }
+   ]
+  },
+  {
+   "title": "Hodinky",
+   "items": [
+    {
+     "title": "Santurce Pitirre: pravé GMT pod tisíc dolarů",
+     "text": "Blake Z. Rong na Worn & Wound chválí ocelové hodinky v leteckém stylu za 999 dolarů. Mají průměr 38 mm, tloušťku 12,9 mm, vodotěsnost 300 metrů a automatický strojek Miyota 9075 s ručičkou druhého časového pásma. Takovou funkci autor v této ceně označuje za vzácnou, příplatek proti verzi bez ní je 50 dolarů.\n\nVýhradu má k nožkám pouzdra, které při pohledu zepředu působí vyboulené.",
+     "sources": [
+      {
+       "name": "Worn & Wound",
+       "url": "https://wornandwound.com/review/review-the-santurce-pitirre-true-gmt-automatic/"
+      }
+     ],
+     "date": "22. 12."
+    }
+   ]
+  }
+ ],
+ "footer": "Shrnutí jsou napsaná vlastními slovy z veřejných zdrojů. Celé články najdeš v odkazech."
+}

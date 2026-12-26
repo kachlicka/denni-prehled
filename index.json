@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "id": "2026-12-26",
+   "title": "sobota 26. prosince 2026",
+   "summary": "Co hýbe republikou, Co hýbe světem, Názory a souvislosti, Kola s beranem, UX, Hodinky",
+   "url": "https://raw.githubusercontent.com/kachlicka/denni-prehled/main/editions/2026-12-26.epub",
+   "size": 14211
+  },
+  {
    "id": "2026-12-25",
    "title": "pátek 25. prosince 2026",
    "summary": "Co hýbe republikou, Co hýbe světem, Názory a souvislosti",
