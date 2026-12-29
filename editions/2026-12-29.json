@@ -1,0 +1,208 @@
+{
+ "title": "Denní přehled",
+ "subtitle": "úterý 29. prosince 2026",
+ "id": "urn:denni-prehled:2026-12-29",
+ "date": "2026-12-29",
+ "lang": "cs",
+ "intro": "Hackeři vzali klientům J&T Banky 32 milionů korun, které banka vrátila, a Google přišel o zdrojový kód dvou modelů Gemini.",
+ "sections": [
+  {
+   "title": "Co hýbe republikou",
+   "items": [
+    {
+     "title": "Hackeři vzali klientům J&T Banky 32 milionů, banka je vrátila",
+     "text": "Nový vývoj kolem útoku na J&T Banku: útočníci se dostali k části osobních údajů a odčerpali peníze z účtů asi 51 klientů. Zjistily to Hospodářské noviny a mluvčí banky to potvrdil. Klientům vše vrátila, škodu zhruba 1,3 milionu eur nese sama.\n\nPatria Finance ze skupiny ČSOB přiznala, že někdo získal přihlašovací jména části klientů platformy WebTrader. Hesla a druhé ověření podle ní vydržely. Pondělní výpadek plateb přes brány u České spořitelny podle jejího mluvčího útok nebyl.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808"
+      }
+     ],
+     "date": "28.–29. 12."
+    },
+    {
+     "title": "GoOut a Zásilkovna hlásí únik kontaktů",
+     "text": "Útočník se 20. prosince dostal do cloudového systému prodejce vstupenek GoOut. Mohl získat jména, e-maily a zašifrovaná hesla, platební údaje podle firmy ne. GoOut radí změnit heslo všude, kde používáš stejné nebo podobné, a zapnout dvoufázové ověření.\n\nU Zásilkovny unikla data přes dodavatele, který provozuje systém zákaznické pomoci. Jde o jména, telefony, e-maily a čísla zásilek, podle firmy asi u 0,1 % zásilek. Počítej s podvodnými zprávami, které budou znát tvoje jméno i číslo balíku.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/veda-technologie/technologie/platforma-goout-hlasi-kyberneticky-utok-utocnik-mohl-ziskat-osobni-udaje_2612282030_dns"
+      },
+      {
+       "name": "CzechCrunch",
+       "url": "https://cc.cz/banky-vypinaji-aplikace-zasilkovna-hlasi-unik-dat-co-se-v-cesku-deje-a-maji-se-lide-utoku-hackeru-bat/"
+      }
+     ],
+     "date": "28.–29. 12."
+    },
+    {
+     "title": "Co dalšího se mění od ledna",
+     "text": "Živnostníkům na hlavní činnost stoupnou minimální měsíční zálohy: sociální na 5281 Kč, zdravotní na 3488 Kč, dohromady o 458 Kč. První pásmo paušální daně vzroste o 500 Kč na 9661 Kč. Rodičovský příspěvek se zvýší z 350 na 400 tisíc, ale jen u dětí narozených od začátku roku 2027.\n\nHotovo není všechno. Nová pravidla podpory v nezaměstnanosti projedná Senát až 6. ledna. Novelu stavebního zákona, která má platit od ledna, napadlo 49 senátorů u Ústavního soudu a ten zatím nerozhodl.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-domov/2027-zmeny-prehled-duchody-osvc-rodice-dane_2612290500_vdv"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Chřipková epidemie po svátcích zřejmě zesílí",
+     "text": "V neděli leželo v nemocnicích přes dva tisíce lidí s respiračními nemocemi, dvě pětiny z nich s chřipkou nebo covidem. Hlášené počty nemocných teď mírně klesají, podle Státního zdravotního ústavu je ale pokles umělý a hodnoty zůstávají vysoké. Po svátcích čekají epidemiologové další nárůst.\n\nNěkteré nemocnice omezily návštěvy, například v Českém Krumlově a Jindřichově Hradci.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chripkova-epidemie-pokracuje-siri-se-i-dalsi-respiracni-nemoci-380805"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Sucho z půdy téměř zmizelo, přehrady se plní",
+     "text": "Na 84 % území je v půdě stejně nebo víc vody, než je průměr let 1961 až 2015, ukazují data projektu InterSucho. Pomohl vlhký prosinec. Horší to zůstává na jižní Moravě, Hané a v Podkrušnohoří.\n\nPřehrady dohánějí ztrátu pomaleji. Slapy jsou plné ze 75 %, Orlík jen z 21 %, Vranov asi ze 30 % a hladinu má deset metrů pod normálem. Srážky mají být nadprůměrné i v příštích čtyřech týdnech.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/diky-snehu-a-destum-sucho-z-pudy-v-cesku-temer-zmizelo-prehrady-se-plni-380815"
+      }
+     ],
+     "date": "29. 12."
+    }
+   ]
+  },
+  {
+   "title": "Co hýbe světem",
+   "items": [
+    {
+     "title": "Úderu na Havanu předcházela tajná jednání o ekonomice",
+     "text": "Washington podle deníku USA Today chtěl, aby se Kuba vzdala kontroly nad velkou částí hospodářství. Nejtvrdší návrh počítal s privatizací přístavů a dalších odvětví výměnou za uvolnění sankcí a ropného embarga. Havana odmítla. Trump útok zdůvodňuje kubánskými zbraněmi, přesvědčivé důkazy ale podle amerických médií nepředložil.\n\nKubánské úřady podle serveru Diario de Cuba po útoku zadržely několik disidentů, mezi nimi třiašedesátiletého Manuela Cuestu. Další drží doma bez internetu.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/trumpovo-zduvodneni-utoku-na-kubu-neni-presvedcive-pisi-americka-media-380811"
+      },
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/kubansky-rezim-utok-usa-vyuzil-k-dalsim-represim-pise-server-diario-de-cuba-380826"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Deset mrtvých na Ukrajině před dalším příměřím",
+     "text": "V Záporoží zahynuli v úterý ráno tři lidé, zasažená byla obytná čtvrť, firma i studentská kolej. Dalších sedm obětí dronových útoků, zčásti už z pondělí, hlásí Charkovská a Sumská oblast.\n\nV devíti oblastech část odběratelů přišla o elektřinu. Druhé sváteční příměří má začít ve středu ve 22:01 našeho času.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-zabijeli-v-zaporozi-v-dnepropetrovske-oblasti-ponicili-domy-380813"
+      },
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-svet/online-ruske-drony-zabily-na-ukrajine-sedm-lidi-moskva-hlasi-take-uder-na-tamni_2612290923_ntu"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Španělsko má dostat pravicovou vládu",
+     "text": "Král Felipe VI. navrhl na premiéra Alberta Núñeze Feijóa, šéfa lidovců, kteří vyhráli listopadové volby. O důvěře bude parlament jednat 12. a 13. ledna. S krajně pravicovou stranou Vox mají lidovci 185 z 350 křesel a Vox už podporu slíbil.\n\nZda usedne i ve vládě, rozhodnuto není. Byla by to první krajní pravice ve španělském kabinetu od smrti diktátora Franka v roce 1975.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/spanelsky-kral-navrhl-aby-se-novym-premierem-stal-sef-lidovcu-feijoo-380816"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "V Leverkusenu se pohřešuje šest lidí",
+     "text": "Nový vývoj po pondělním zřícení obytného domu: počet pohřešovaných klesl z deseti na šest, protože čtyři lidé v domě nebyli. Dvě oběti jsou obyvatelé domu, muž (44) a žena (46). Práci záchranářů zdržuje azbest v troskách. Jde o stav z úterního dopoledne, příčina známá není.",
+     "sources": [
+      {
+       "name": "Solinger Nachrichten",
+       "url": "https://solinger-nachrichten.de/2026/12/29/hauseinsturz-in-leverkusen-zwei-tote-und-sechs-vermisste-darunter-offenbar-auch-zwei-kinder/"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Úder v Jemenu zabil nejméně 28 lidí",
+     "text": "Oběti náletu koalice vedené Saúdskou Arábií hlásí ministerstvo zdravotnictví, které ovládají hútíové. Čísla jsou předběžná.",
+     "sources": [
+      {
+       "name": "ČT24, Právě se děje",
+       "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "KLDR letos ukradla kryptoměny skoro za sedm miliard dolarů",
+     "text": "Hackeři severokorejského režimu připravili zahraniční firmy o virtuální aktiva za 6,95 miliardy dolarů. Uvádí to podle agentury Reuters jihokorejská zpravodajská služba.",
+     "sources": [
+      {
+       "name": "ČT24, Právě se děje",
+       "url": "https://ct24.ceskatelevize.cz/textovy-prenos/prave-se-deje-380"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Triceratops mohl vážit až 13 tun",
+     "text": "Švýcarští paleontologové popsali mimořádně velkou kostru přezdívanou Willard. Měří přes osm metrů a kromě lebky se dochovaly i části těla, což je u triceratopsů vzácné. Zdravý dospělec podle nich mohl být nebezpečným soupeřem i pro tyranosaura. Studie vyšla ve Swiss Journal of Palaeontology.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/veda/triceratops-byl-mozna-i-pro-t-rexe-prilis-velkym-soustem-naznacuje-studie-380807"
+      }
+     ],
+     "date": "29. 12."
+    }
+   ]
+  },
+  {
+   "title": "AI",
+   "items": [
+    {
+     "title": "Google přišel o zdrojový kód dvou modelů Gemini",
+     "text": "Útočník během vánočních svátků pronikl do testovacího cloudu Googlu a odcizil kód modelů Gemini 4 Hydrogen a Gemini 4 Carbon. Využil chybu spojenou s přihlašovacími údaji jednoho zaměstnance. Kolik dat zmizelo, firma neuvedla, a pachatel známý není.\n\nPodobný incident oznámil o dva dny dřív francouzský Mistral. Jestli spolu souvisejí, agentura Reuters nezjistila. Jde o jeden z prvních veřejně přiznaných případů, kdy velká firma ze Silicon Valley o technologii AI přišla krádeží.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyberutocnik-ukradl-googlu-kod-dvou-modelu-gemini-380827"
+      }
+     ],
+     "date": "29. 12."
+    }
+   ]
+  },
+  {
+   "title": "Názory a souvislosti",
+   "items": [
+    {
+     "title": "Lampa, která ničí viry přímo mezi lidmi, má zatím slabé důkazy",
+     "text": "Vědecká novinářka, která se podepisuje jen jako Niba, zkoumá v MIT Technology Review ultrafialové světlo s vlnovou délkou 222 nanometrů. Běžné dezinfekční UV poškozuje kůži a oči, tohle proniká do tkání mnohem méně. Lampy by proto mohly čistit vzduch, i když jsou v místnosti lidé. V USA už svítí v několika kancelářích, ve škole a v divadle.\n\nJejí závěr je zdrženlivý: může to být jeden z nástrojů, ne náhrada větrání a filtrů. Čistý vzduch podle ní potřebuje hlavně veřejné peníze a vymahatelné normy.\n\nDůkazy si totiž odporují. V jednom pokusu zmizelo ze vzduchu 99,8 % myšího noroviru, jenže v místnosti s neobvykle silným větráním. V předběžné dánské studii z domovů pro seniory ubylo infekcí léčených v nemocnici tam, kde lampy visely ve společných prostorách. V zařízení, kde byly i v pokojích, se jasné zlepšení neukázalo. Lampy navíc tvoří trochu ozonu.\n\nDonald Milton z Marylandské univerzity připomíná, že zničit virus ve vzduchu ještě neznamená zabránit nákaze. Opačně mluví Vivian Belenky, podle které už další důkazy potřeba nejsou. Je ovšem spoluzakladatelkou firmy Aerolamp, která lampy prodává.\n\nPoznámka: Na textu je cenné, že ukazuje rozdíl mezi „ničí viry“ a „lidé jsou méně nemocní“. U dánské studie ale chybí velikost vzorku i popis, jak vznikla, takže její váhu z článku nepoznáš. Zatím z ní proto nejde vyvozovat nic ani pro, ani proti.",
+     "sources": [
+      {
+       "name": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer"
+      }
+     ],
+     "date": "28. 12."
+    },
+    {
+     "title": "Nejslabším místem bank a e-shopů bývá jejich dodavatel",
+     "text": "Ondřej Holzman z CzechCrunche skládá dohromady dva měsíce útoků na české banky, obchody, kryptosměnárnu i ministerstvo vnitra. Že by za nimi stál jeden pachatel, podle něj nic nedokládá. Řadu z nich ale spojuje cesta dovnitř: útočníci nešli na firmu přímo, nýbrž přes někoho, kdo pro ni pracuje.\n\nDokládá to únikem u Zásilkovny a u obchodů IKEA a DM. Že útoků přibývá, ukazuje na číslech. Úřad pro kybernetickou bezpečnost jich v listopadu evidoval 36, zhruba dvakrát víc než loni za průměrný měsíc. Evropské centrální bance letos banky nahlásily 90 incidentů, také dvojnásobek.\n\nPro běžného člověka z toho podle autora plynou dvě věci. Uniklé kontakty poslouží hlavně k přesvědčivějším podvodům. A bankovnictví bude vypadávat častěji, protože ho banky budou odstavovat kvůli opravám. Neoprávněnou platbu musí banka vrátit zpravidla do konce dalšího pracovního dne. Neplatí to, když převod potvrdíš sám, třeba na pokyn falešného bankéře.\n\nPoznámka: Tvrzení, že AI útoky zrychluje, stojí v článku hlavně na lidech z oboru. Adam Meyers pracuje pro CrowdStrike, který ochranu prodává. U českých případů použití AI nikdo nepotvrdil. Růst čísel navíc může zčásti znamenat, že se incidenty poctivěji hlásí.\n\nBez odpovědi zůstává nejzajímavější otázka: jak u Fio banky prošly podvodné platby zhruba třiceti lidem a firmám bez jejich potvrzení. Banka peníze vrátila, ale vysvětlení nedala.",
+     "sources": [
+      {
+       "name": "CzechCrunch",
+       "url": "https://cc.cz/banky-vypinaji-aplikace-zasilkovna-hlasi-unik-dat-co-se-v-cesku-deje-a-maji-se-lide-utoku-hackeru-bat/"
+      }
+     ],
+     "date": "29. 12."
+    }
+   ]
+  }
+ ],
+ "footer": "Shrnutí jsou napsaná vlastními slovy z veřejných zdrojů. Celé články najdeš v odkazech."
+}
