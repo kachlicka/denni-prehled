@@ -1,0 +1,162 @@
+{
+ "title": "Denní přehled",
+ "subtitle": "středa 30. prosince 2026",
+ "id": "urn:denni-prehled:2026-12-30",
+ "date": "2026-12-30",
+ "lang": "cs",
+ "intro": "Od ledna zdraží energie většině domácností, kyberútoky se šíří na banky a úřady v dalších zemích a na Ukrajině má ve středu ve 22:01 začít druhé sváteční příměří.",
+ "sections": [
+  {
+   "title": "Co hýbe republikou",
+   "items": [
+    {
+     "title": "Elektřina i plyn od ledna zdraží většině domácností",
+     "text": "Dražší budou hlavně smlouvy na dobu neurčitou, které má většina lidí. Průměrné domácnosti u ČEZ stoupne elektřina o necelých 70 Kč měsíčně a plyn o 90 Kč, obojí bez DPH. Týká se to 1,6 milionu zákazníků. Centropol zvedá elektřinu na dobu neurčitou zhruba o 7 %, zdražují také E.ON, innogy a MND.\n\nRegulovaná část ceny roste asi o 3 % u elektřiny a o víc než 3,5 % u plynu. Zbytek je hlavně důsledek dražších energií na burzách. Fixace bývají podle ČT24 i po zdražení levnější než smlouva na dobu neurčitou a zájem o ně roste.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/elektrina-i-plyn-od-noveho-roku-zdrazi-vyssi-ceny-cekaji-vetsinu-domacnosti-380825"
+      }
+     ],
+     "date": "29.–30. 12."
+    },
+    {
+     "title": "E-shopy musí mít tlačítko pro odstoupení od smlouvy",
+     "text": "Od ledna musí každý internetový prodejce na webu viditelně nabídnout tlačítko, kterým zákazník odstoupí od smlouvy. K dispozici má být po celou lhůtu pro vrácení, nejčastěji 14 dní. Po kliknutí vyplníš krátký formulář a obchod ti má přijetí potvrdit.\n\nPovinnost vychází z evropských pravidel a dohlíží na ni Česká obchodní inspekce. Za chybějící tlačítko nebo nepotvrzené odstoupení hrozí pokuta až 5 milionů korun.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-domov/e-shopy-musi-od-ledna-usnadnit-vraceni-zbozi-zakon-jim-narizuje-mit-tlacitko-pro_2612292122_jkd"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Papírové žádanky k lékaři začnou v létě mizet",
+     "text": "Žádanku na rentgen, ke specialistovi nebo na fyzioterapii si mají ordinace od léta 2027 posílat elektronicky. Laboratorní vyšetření se přidají v lednu 2028 a od roku 2029 povedou lékaři povinně elektronicky celou zdravotní dokumentaci.\n\nDnes je posílání dobrovolné a jde o jednotky tisíc žádanek. Koalice soukromých lékařů odhaduje náklady celé elektronizace na 15 miliard korun a ambulantní specialisté si stěžují, že na rozdíl od nemocnic dotace nedostali.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-domov/papirove-zadanky-k-lekari-skonci-budou-elektronicke-zmena-se-pristi-rok-zacne_2612300807_ako"
+      }
+     ],
+     "date": "30. 12."
+    }
+   ]
+  },
+  {
+   "title": "Co hýbe světem",
+   "items": [
+    {
+     "title": "Rusko a Ukrajina si vyměnily po 350 zajatcích",
+     "text": "Výměna proběhla ve středu na hraničním přechodu Novaja Huta mezi Běloruskem a Ukrajinou. Ve čtvrtek má následovat stejný počet, celkem se tedy domů vrátí 700 lidí z každé strany. Předchozí výměna v polovině prosince se týkala 1002 zajatců na každé straně.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-svet/online-rusko-a-ukrajina-si-vymenily-po-350-zajatcich-celkem-jich-ma-byt-700_2612301458_ako"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "Kyjev a Kryvyj Rih pod útokem před druhým příměřím",
+     "text": "Kyjevem v noci na středu otřásly výbuchy, předtím letectvo varovalo před ruskými balistickými střelami. V Boryspilu u Kyjeva zahynul jeden člověk, v samotném městě jsou čtyři zranění. Kryvyj Rih zůstal úplně bez elektřiny a v dolech podle ranních zpráv uvázlo 223 horníků. Jestli už jsou venku, dostupné zdroje neuvádějí.\n\nDruhé sváteční příměří má platit od středy 22:01 do pátku 22:01 našeho času.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://irozhlas.cz/zpravy-svet/online-kyjevem-pred-nadchazejicim-primerim-s-ruskem-otrasly-vybuchy-kryvyj-rih_2612300635_ntu"
+      },
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-stredy-30-prosince-380850"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "Útoky odstavují banky od Nizozemska po Maltu",
+     "text": "Vlna, která zasáhla české banky, se týká i dalších zemí. Bank of Valletta, největší banka na Maltě, má internetové služby třetí den mimo provoz a potvrdila únik části údajů o klientech. Karty fungují. Přístup omezily také belgická Degroof Petercam a nizozemská NIBC, německá Hanseatic Bank vypnula internetové i mobilní bankovnictví už minulý týden.\n\nFrancouzský premiér Sébastien Lecornu mluví o bezprecedentní vlně útoků, kterou zrychluje umělá inteligence. Nedostupný byl ve středu i web dolní komory parlamentu.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "Slovenský úřad vlády hlásí hackerský útok",
+     "text": "Napadení svých systémů oznámil v úterý večer, rozsah ani škody zatím neupřesnil. Část systémů odpojil od internetu. Slovenská policie podle deníku SME eviduje pět útoků na kritickou infrastrukturu.\n\nStát už přes Vánoce na tři dny vypnul hlavní portál pro elektronické vyřizování úředních věcí. Kdo za útoky stojí, iROZHLAS neuvádí.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zpravy-svet/hackeri-napadli-urad-vlady-na-slovensku-nektere-instituce-vypinaji-cast_2612301520_ako"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "Leverkusen: osm mrtvých, vyšetřuje se obyvatel domu",
+     "text": "Nový vývoj po pondělním zřícení: záchranáři vyprostili osm mrtvých včetně sedmileté dívky a ve středu v poledne pátrání ukončili. Nikdo další se podle hasičů nepohřešuje.\n\nStátní zastupitelství vyšetřuje šestapadesátiletého obyvatele domu kvůli podezření, že způsobil výbuch výbušninou. Muž je v kritickém stavu a vyslechnout ho zatím nešlo. Motiv není jasný.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/svet/zachranari-vyprostili-v-leverkusenu-tela-zrejme-vsech-osmi-obeti-380834"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "Británie zakáže cigarety celé generaci",
+     "text": "Kdo se narodil 1. ledna 2009 nebo později, si v Británii cigarety legálně nekoupí nikdy. Zákon začne platit v lednu a po Maledivách jde o druhou zemi s takovým zákazem.\n\nOmezí i vapování: nově nebude povolené v autě s dětmi, na dětských hřištích, před školami a v nemocnicích. Vláda navíc může regulovat příchutě a obaly.",
+     "sources": [
+      {
+       "name": "iROZHLAS",
+       "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/britanie-se-od-ledna-stane-druhou-zemi-na-svete-s-generacnim-zakazem-tabaku_2612290620_cen"
+      }
+     ],
+     "date": "29. 12."
+    },
+    {
+     "title": "Tornád v USA může přibýt až o třetinu",
+     "text": "Klimatologové z Illinoiské univerzity spojili osm klimatických modelů s podrobným rozlišením tří kilometrů. Pro roky 2040 až 2059 jim v USA vychází v průměru asi o 30 % víc tornád, místy až o polovinu. Jarní tornáda by se přesouvala na jihovýchod země.\n\nVýpočet ale stojí na nejhorším emisním scénáři, který může být podle samotných autorů příliš extrémní. Pro Evropu podobná studie zatím není.",
+     "sources": [
+      {
+       "name": "ČT24",
+       "url": "https://ct24.ceskatelevize.cz/clanek/veda/tornad-muze-byt-do-poloviny-stoleti-az-o-tretinu-vic-predpovida-novy-model-380833"
+      }
+     ],
+     "date": "30. 12."
+    }
+   ]
+  },
+  {
+   "title": "Názory a souvislosti",
+   "items": [
+    {
+     "title": "Digitální stát letos hlavně posouval termíny",
+     "text": "Jiří Peterka na Lupě bilancuje rok českého eGovernmentu. Tvrdí, že v čele se vyměnili lidé, velké projekty se ale dál zpožďují a rok navíc poznamenaly kybernetické útoky. Digitalizace teď spadá přímo pod premiéra, šéf Digitální a informační agentury se v březnu vyměnil a jeden vládní zmocněnec vydržel jen něco přes dva měsíce.\n\nZpoždění dokládá na konkrétních věcech. Nový plán vybral z více než 500 záměrů 55 projektů a k 28. prosinci hlásil hotové dva. Evropská peněženka digitální identity má podle Unie fungovat do konce letoška, v Česku ji autor čeká zhruba o rok později. Povinná elektronická příprava zákonů se odložila na rok 2029.\n\nZa nezodpovědné Peterka považuje, že plán nemá v kyberbezpečnosti jediný prioritní projekt, přestože letos útočníci zasáhli i síť ministerstva vnitra. Připomíná také výtku kontrolního úřadu, že stát staré postupy často jen převede do počítače a nezjednoduší je. Povedly se naopak eDoklady: při říjnových volbách je bez potíží použilo přes 100 tisíc lidí.\n\nPodstatná je jeho závěrečná úvaha. Útoky se podle něj buď stanou běžnou součástí života, nebo odezní, nebo se lidé vrátí k papíru.\n\nPoznámka: Peterka je konzultant a deset let seděl v Radě Českého telekomunikačního úřadu, vlastní zájem na popsaných projektech článek neuvádí. Stát měří hlavně termíny. Dva hotové projekty z 55 ale u nového plánu mnoho neříkají a s peněženkou se podle článku opožďují i jiné země. Užitečnější by bylo vědět, která zpoždění lidi opravdu něco stojí.",
+     "sources": [
+      {
+       "name": "Lupa.cz",
+       "url": "https://www.lupa.cz/clanky/rok-2026-v-ceskem-egovernmentu-nastup-mlade-krve-a-kybernetickych-utoku/"
+      }
+     ],
+     "date": "30. 12."
+    },
+    {
+     "title": "V Číně staví datová centra i výrobce hraček, na dluh",
+     "text": "Viola Zhou v Rest of World popisuje, jak se do pronájmu výpočetního výkonu pro AI vrhly desítky čínských firem, které s technologiemi neměly nic společného: výrobce hraček, úklidová firma nebo producent glutamátu. Podle ní z toho vznikají zrušené zakázky, nevyužité stroje a rostoucí dluhy.\n\nNejsilnější jsou čísla o zadlužení. Hračkářský Goldlok ohlásil dva obchody za 6,8 miliardy jüanů, asi miliardu dolarů, na pět let. Podíl závazků na majetku mu má stoupnout ze 42 na 80 %. Přitom se loni v Číně využilo jen 36,8 % dostupné kapacity pro AI.\n\nAutorka vysvětluje, jak jde nedostatek a přebytek dohromady. Místní vlády často nakoupily domácí čipy, na kterých oblíbené modely neběží, zatímco výkonných čipů je kvůli americkým omezením málo. Kyle Chan z Brookings Institution to označuje za neuvěřitelně neefektivní. Před nákupy čipů naslepo varoval v listopadu i list ústřední stranické školy.\n\nDůležité je to podle článku proto, že vzácné čipy končí jinde než v předních laboratořích a prodělat mohou i firmy, které s AI začaly teprve teď.\n\nPoznámka: Údaj o využití je celostátní a z roku 2025, o centrech jmenovaných firem nic neříká. Jeden z příkladů navíc tezi podporuje slabě: firma Maixinlin zrušila nákup 128 serverů, protože je dodavatel nestihl dodat, ne kvůli chybějící poptávce. Vyjádření popisovaných firem v textu chybí.",
+     "sources": [
+      {
+       "name": "Rest of World",
+       "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/"
+      }
+     ],
+     "date": "28. 12."
+    }
+   ]
+  }
+ ],
+ "footer": "Shrnutí jsou napsaná vlastními slovy z veřejných zdrojů. Celé články najdeš v odkazech."
+}
