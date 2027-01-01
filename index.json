@@ -1,6 +1,13 @@
 {
  "editions": [
   {
+   "id": "2027-01-01",
+   "title": "pátek 1. ledna 2027",
+   "summary": "Co hýbe republikou, Co hýbe světem, AI, Názory a souvislosti",
+   "url": "https://raw.githubusercontent.com/kachlicka/denni-prehled/main/editions/2027-01-01.epub",
+   "size": 11215
+  },
+  {
    "id": "2026-12-31",
    "title": "čtvrtek 31. prosince 2026",
    "summary": "Co hýbe republikou, Co hýbe světem, AI, Názory a souvislosti",
